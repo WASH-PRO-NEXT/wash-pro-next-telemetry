@@ -1,0 +1,68 @@
+{
+  "id": "wash-pro-next-example-telemetry",
+  "kind": "component",
+  "name": {
+    "ru": "Telemetry (пример)",
+    "en": "Telemetry (example)"
+  },
+  "description": {
+    "ru": "Пример компонента: добавляет Telemetry в раздел Monitoring.",
+    "en": "Example component: adds Telemetry under Monitoring."
+  },
+  "version": "0.1.0",
+  "author": "WASH-PRO",
+  "license": "MIT",
+  "category": "monitoring",
+  "repository": "https://github.com/WASH-PRO-NEXT/wash-pro-next-telemetry",
+  "dependencies": [],
+  "minPlatformVersion": "0.1.0",
+  "compatibility": ["mqtt"],
+  "menu": [
+    {
+      "section": {
+        "slug": "monitoring",
+        "title": { "ru": "Мониторинг", "en": "Monitoring" },
+        "order": 40
+      },
+      "item": {
+        "path": "/components/telemetry",
+        "label": { "ru": "Телеметрия", "en": "Telemetry" },
+        "icon": "Activity",
+        "permission": "Telemetry.View",
+        "order": 20
+      }
+    }
+  ],
+  "widgets": [
+    {
+      "id": "telemetry.live-points",
+      "type": "stat",
+      "title": { "ru": "Точки телеметрии", "en": "Telemetry points" },
+      "order": 110,
+      "permission": "Telemetry.View",
+      "hostSlot": "custom"
+    }
+  ],
+  "permissions": [
+    {
+      "id": "Telemetry.View",
+      "label": { "ru": "Просмотр телеметрии", "en": "View telemetry" },
+      "group": "Telemetry"
+    },
+    {
+      "id": "Telemetry.Edit",
+      "label": { "ru": "Редактирование телеметрии", "en": "Edit telemetry" },
+      "group": "Telemetry"
+    },
+    {
+      "id": "Telemetry.Delete",
+      "label": { "ru": "Удаление телеметрии", "en": "Delete telemetry" },
+      "group": "Telemetry"
+    },
+    {
+      "id": "Telemetry.Export",
+      "label": { "ru": "Экспорт телеметрии", "en": "Export telemetry" },
+      "group": "Telemetry"
+    }
+  ]
+}
